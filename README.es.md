@@ -9,6 +9,43 @@ Gratis, sin anuncios y sin suscripciones.
 
 ![Microspace en modo oscuro y claro](screenshots/panel-es.png)
 
+## Instalar
+
+Requisitos: **macOS 13 o posterior**, en Apple Silicon o Intel. Las funciones de Apple
+Intelligence necesitan macOS 26 con Apple Intelligence activada.
+
+**Con Homebrew (recomendado)**
+
+```bash
+brew install --cask NightSpec/tap/microspace
+```
+
+**Descarga directa:** baja `Microspace-x.y.dmg` de la [última versión](../../releases/latest),
+ábrelo y arrastra **Microspace** a *Aplicaciones*.
+
+### La primera vez
+
+1. **Ábrela.** macOS dirá que no puede verificar al desarrollador (ver
+   [por qué](#por-qué-macos-avisa-al-abrirla)). Ve a **Ajustes del Sistema → Privacidad y
+   seguridad** y pulsa **Abrir igualmente**, hacia el final (Homebrew también lo indica). Atajo a
+   esa pantalla: `open "x-apple.systempreferences:com.apple.settings.PrivacySecurity.extension"`
+
+   ![Privacidad y seguridad: Abrir igualmente](screenshots/open-anyway-es.png)
+2. **Dale acceso total al disco** (recomendado). Sin él, macOS oculta a Microspace el Correo,
+   Safari, la Papelera y los datos de otras apps, y las cifras salen cortas. Pulsa **Dar acceso
+   total al disco** en Microspace, o ve a **Ajustes del Sistema → Privacidad y seguridad → Acceso
+   total al disco** y activa Microspace. Atajo:
+   `open "x-apple.systempreferences:com.apple.preference.security?Privacy_AllFiles"`
+
+   ![Privacidad y seguridad: Acceso total al disco](screenshots/full-disk-access-es.png)
+
+Microspace analiza al abrirse. No se borra nada hasta que confirmes una lista.
+
+> [!NOTE]
+> **Este aviso desaparecerá.** En el futuro Microspace pasará a una licencia oficial de Apple
+> Developer, firmada y notarizada por Apple. Ahora mismo el proyecto no tiene el apoyo suficiente
+> para costearla ([más](#por-qué-macos-avisa-al-abrirla)).
+
 > [!WARNING]
 > **Úsala bajo tu propia responsabilidad.** Microspace borra los archivos que tú eliges. Por
 > defecto todo va a la Papelera y cada borrado muestra antes la lista completa (ver
@@ -144,43 +181,6 @@ lo que vuelve cada pocas semanas y una exportación a CSV.
 **¿La has probado en otro Mac?** Cuéntanoslo en [Issues](../../issues) con el modelo, el chip y la
 versión de macOS, y lo añado a la tabla.
 
-## Instalar
-
-Requisitos: **macOS 13 o posterior**, en Apple Silicon o Intel. Las funciones de Apple
-Intelligence necesitan macOS 26 con Apple Intelligence activada.
-
-**Con Homebrew (recomendado)**
-
-```bash
-brew install --cask NightSpec/tap/microspace
-```
-
-**Descarga directa:** baja `Microspace-x.y.dmg` de la [última versión](../../releases/latest),
-ábrelo y arrastra **Microspace** a *Aplicaciones*.
-
-### La primera vez
-
-1. **Ábrela.** macOS dirá que no puede verificar al desarrollador (ver
-   [por qué](#por-qué-macos-avisa-al-abrirla)). Ve a **Ajustes del Sistema → Privacidad y
-   seguridad** y pulsa **Abrir igualmente**, hacia el final (Homebrew también lo indica). Atajo a
-   esa pantalla: `open "x-apple.systempreferences:com.apple.settings.PrivacySecurity.extension"`
-
-   ![Privacidad y seguridad: Abrir igualmente](screenshots/open-anyway-es.png)
-2. **Dale acceso total al disco** (recomendado). Sin él, macOS oculta a Microspace el Correo,
-   Safari, la Papelera y los datos de otras apps, y las cifras salen cortas. Pulsa **Dar acceso
-   total al disco** en Microspace, o ve a **Ajustes del Sistema → Privacidad y seguridad → Acceso
-   total al disco** y activa Microspace. Atajo:
-   `open "x-apple.systempreferences:com.apple.preference.security?Privacy_AllFiles"`
-
-   ![Privacidad y seguridad: Acceso total al disco](screenshots/full-disk-access-es.png)
-
-Microspace analiza al abrirse. No se borra nada hasta que confirmes una lista.
-
-> [!NOTE]
-> **Este aviso desaparecerá.** En el futuro Microspace pasará a una licencia oficial de Apple
-> Developer, firmada y notarizada por Apple. Ahora mismo el proyecto no tiene el apoyo suficiente
-> para costearla ([más](#por-qué-macos-avisa-al-abrirla)).
-
 ## Actualizar
 
 **Microspace se actualiza sola.** Cuando sale una versión nueva la descarga, comprueba que está
@@ -203,7 +203,7 @@ confías. O descarga el nuevo `.dmg` y vuelve a arrastrar Microspace a *Aplicaci
 
 ## Desinstalar
 
-1. Cierra Microspace. Lo que movió a la Papelera sigue ahí hasta que la vacíes.
+1. Cierra Microspace (el botón de apagado arriba del panel, o ⌘Q). Lo que movió a la Papelera sigue ahí hasta que la vacíes.
 2. `brew uninstall --cask microspace`, o arrastra Microspace a la Papelera.
 3. Opcional, para borrar también su historial y sus ajustes:
 

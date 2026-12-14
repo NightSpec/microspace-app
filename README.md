@@ -9,6 +9,43 @@ Free, no ads, no subscriptions.
 
 ![Microspace in dark and light mode](screenshots/panel-en.png)
 
+## Install
+
+Requirements: **macOS 13 or later**, on Apple Silicon or Intel. Apple Intelligence features need
+macOS 26 with Apple Intelligence on.
+
+**With Homebrew (recommended)**
+
+```bash
+brew install --cask NightSpec/tap/microspace
+```
+
+**Direct download:** get `Microspace-x.y.dmg` from the [latest release](../../releases/latest),
+open it and drag **Microspace** to *Applications*.
+
+### First launch
+
+1. **Open it.** macOS will say it can't verify the developer (see
+   [why](#why-macos-warns-on-first-launch)). Go to **System Settings → Privacy & Security** and
+   click **Open Anyway**, near the bottom (Homebrew prints this too). Shortcut to that screen:
+   `open "x-apple.systempreferences:com.apple.settings.PrivacySecurity.extension"`
+
+   ![Privacy & Security: Open Anyway](screenshots/open-anyway-en.png)
+2. **Allow Full Disk Access** (recommended). Without it macOS hides Mail, Safari, the Trash and
+   other apps' data from Microspace, and the figures come out short. Click **Grant Full Disk
+   Access** in Microspace, or go to **System Settings → Privacy & Security → Full Disk Access**
+   and turn on Microspace. Shortcut:
+   `open "x-apple.systempreferences:com.apple.preference.security?Privacy_AllFiles"`
+
+   ![Privacy & Security: Full Disk Access](screenshots/full-disk-access-en.png)
+
+Microspace scans when it opens. Nothing is removed until you confirm a list.
+
+> [!NOTE]
+> **This warning will go away.** In the future Microspace will move to an official Apple Developer
+> license, signed and notarized by Apple. Right now the project doesn't have enough support to
+> cover it ([more](#why-macos-warns-on-first-launch)).
+
 > [!WARNING]
 > **Use at your own risk.** Microspace removes files you choose. Everything goes to the Trash by
 > default and every removal shows the full list first (see [Safety](#safety)), but it has only
@@ -140,43 +177,6 @@ back every few weeks, and an export to CSV.
 **Tried it on another Mac?** Please tell us in [Issues](../../issues) with the model, chip and
 macOS version, and I'll add it to the table.
 
-## Install
-
-Requirements: **macOS 13 or later**, on Apple Silicon or Intel. Apple Intelligence features need
-macOS 26 with Apple Intelligence on.
-
-**With Homebrew (recommended)**
-
-```bash
-brew install --cask NightSpec/tap/microspace
-```
-
-**Direct download:** get `Microspace-x.y.dmg` from the [latest release](../../releases/latest),
-open it and drag **Microspace** to *Applications*.
-
-### First launch
-
-1. **Open it.** macOS will say it can't verify the developer (see
-   [why](#why-macos-warns-on-first-launch)). Go to **System Settings → Privacy & Security** and
-   click **Open Anyway**, near the bottom (Homebrew prints this too). Shortcut to that screen:
-   `open "x-apple.systempreferences:com.apple.settings.PrivacySecurity.extension"`
-
-   ![Privacy & Security: Open Anyway](screenshots/open-anyway-en.png)
-2. **Allow Full Disk Access** (recommended). Without it macOS hides Mail, Safari, the Trash and
-   other apps' data from Microspace, and the figures come out short. Click **Grant Full Disk
-   Access** in Microspace, or go to **System Settings → Privacy & Security → Full Disk Access**
-   and turn on Microspace. Shortcut:
-   `open "x-apple.systempreferences:com.apple.preference.security?Privacy_AllFiles"`
-
-   ![Privacy & Security: Full Disk Access](screenshots/full-disk-access-en.png)
-
-Microspace scans when it opens. Nothing is removed until you confirm a list.
-
-> [!NOTE]
-> **This warning will go away.** In the future Microspace will move to an official Apple Developer
-> license, signed and notarized by Apple. Right now the project doesn't have enough support to
-> cover it ([more](#why-macos-warns-on-first-launch)).
-
 ## Update
 
 **Microspace updates itself.** When a new version is out it downloads it, checks that it is
@@ -199,7 +199,7 @@ trusted. Or download the new `.dmg` and drag Microspace to *Applications* again.
 
 ## Uninstall
 
-1. Quit Microspace. What it moved to the Trash stays there until you empty it.
+1. Quit Microspace (the power button at the top of the panel, or ⌘Q). What it moved to the Trash stays there until you empty it.
 2. `brew uninstall --cask microspace`, or drag Microspace to the Trash.
 3. Optional, to remove its history and settings too:
 
