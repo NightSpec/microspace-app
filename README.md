@@ -222,11 +222,39 @@ improvements. If you'd like to help make that happen, see [Support](#support).
 ## Privacy
 
 Microspace **collects no usage data** and sends nothing about your files anywhere. Everything is
-measured on your Mac. It connects to the internet for one thing only:
+measured on your Mac. It connects to the internet only for this:
 
 - **Checking this repository for a new version** (when the app opens and every 15 minutes) and,
   when there is one, downloading it from this repository's release. It sends nothing about you or
   your Mac. You can turn it off in *Settings → Updates*.
+- **Error reports, only if you agree** (from version 0.2.0). Microspace asks once, after its
+  first scan; off by default, and you can change it anytime with **Send error reports** in
+  *Settings* or at the bottom of the panel.
+
+### Error reports and Sentry
+
+We use [Sentry](https://sentry.io), a service for finding bugs, to learn when Microspace fails on
+someone's Mac and fix it. Reports are stored on Sentry's servers in the EU and only we can see
+them. They hold **bug data only**, nothing about you or your disks:
+
+| Sent | Never sent |
+|---|---|
+| What failed: a crash (its report, with your user folder removed), the kind of item that couldn't be removed and how many, a failed administrator removal, an Apple Intelligence question with no answer. And **once per Mac**, that Microspace works there (with whether it has Full Disk Access and Apple Intelligence) | Your name, email or user name |
+| Microspace and macOS versions, and how Microspace was installed (Homebrew or disk image) | Your IP address or location (Sentry is set not to store them) |
+| Mac model and chip (e.g. `Mac16,13`, M4) and the app language | Serial number or any ID for your Mac or for you |
+| | Paths, file or folder names, sizes, or anything on your disks |
+
+No usage statistics and no tracking: apart from those "works on this Mac" notes, if nothing
+fails, nothing is sent. At most 20 reports a day, and the same problem once a day.
+
+### Report a problem
+
+Something not working? Press **Report a problem** in *Settings* or at the bottom of the panel and
+tell us what happened. It reaches us through Sentry with the same Mac details as an error report,
+plus your email only if you write it (so we can reply). No GitHub account needed, and it doesn't
+depend on the error reports switch: it's sent only when you press **Send**. If you prefer a
+public report, **Open on GitHub** fills in a new
+[issue](https://github.com/NightSpec/microspace-app/issues) for you.
 
 **Apple Intelligence** runs on your Mac, only when you ask. It gets names, kinds, sizes, dates,
 the folder each thing came from (written with `~`) and your own habits counted on this Mac, never

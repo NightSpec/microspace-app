@@ -231,6 +231,35 @@ mide en tu Mac. Solo se conecta a internet para esto:
 - **Comprobar en este repositorio si hay una versión nueva** (al abrir la app y cada 15 minutos) y,
   si la hay, descargarla de la versión publicada aquí. No envía nada sobre ti ni sobre tu Mac.
   Puedes desactivarlo en *Ajustes → Actualizaciones*.
+- **Informes de errores, solo si aceptas** (desde la versión 0.2.0). Microspace pregunta una vez,
+  después de su primer análisis; están desactivados por defecto y puedes cambiarlo cuando quieras
+  con **Enviar informes de errores** en *Ajustes* o abajo del panel.
+
+### Informes de errores y Sentry
+
+Usamos [Sentry](https://sentry.io), un servicio para encontrar errores, para saber cuándo
+Microspace falla en el Mac de alguien y arreglarlo. Los informes se guardan en servidores de
+Sentry en la UE y solo los vemos nosotros. Contienen **solo datos del error**, nada sobre ti ni
+sobre tus discos:
+
+| Se envía | Nunca se envía |
+|---|---|
+| Qué falló: un cierre inesperado (su informe, sin tu carpeta de usuario), el tipo de elemento que no se pudo quitar y cuántos, un borrado como administrador que falló, una pregunta a Apple Intelligence sin respuesta. Y **una sola vez por Mac**, que Microspace funciona en él (con si tiene acceso total al disco y Apple Intelligence) | Tu nombre, tu correo ni tu nombre de usuario |
+| Las versiones de Microspace y de macOS, y cómo se instaló Microspace (Homebrew o imagen de disco) | Tu dirección IP ni tu ubicación (Sentry está configurado para no guardarlas) |
+| El modelo de Mac y su chip (p. ej. `Mac16,13`, M4) y el idioma de la app | El número de serie ni ningún identificador de tu Mac o tuyo |
+| | Rutas, nombres de archivos o carpetas, tamaños ni nada de lo que hay en tus discos |
+
+Sin estadísticas de uso ni seguimiento: aparte de esos avisos de «funciona en este Mac», si nada
+falla, no se envía nada. Como mucho 20 informes al día, y el mismo problema una vez al día.
+
+### Reportar un problema
+
+¿Algo no funciona? Pulsa **Reportar un problema** en *Ajustes* o abajo del panel y cuéntanos qué
+ha pasado. Nos llega a través de Sentry con los mismos datos del Mac que un informe de errores, y
+tu correo solo si lo escribes (para poder responderte). No necesitas cuenta de GitHub ni tener
+activados los informes de errores: solo se envía cuando pulsas **Enviar**. Si prefieres un aviso
+público, **Abrir en GitHub** te deja rellenada una nueva
+[incidencia](https://github.com/NightSpec/microspace-app/issues).
 
 **Apple Intelligence** funciona en tu Mac, solo cuando se lo pides. Recibe nombres, tipos,
 tamaños, fechas, la carpeta de la que vino cada cosa (escrita con `~`) y tus propios hábitos
