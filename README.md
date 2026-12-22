@@ -66,8 +66,8 @@ Microspace scans when it opens. Nothing is removed until you confirm a list.
   duplicates.
 - **The Trash on every disk**: where each thing came from, put it back, or delete only what you
   pick.
-- **Apple Intelligence on your Mac** (macOS 26): "What is it?" for any folder, a folder summary
-  and a review of the Trash. On device only.
+- **Apple Intelligence on your Mac** (macOS 26): rest the pointer on any file or folder and it tells
+  you what it is; plus a folder summary and a review of the Trash. On device only.
 - **History** of what you freed, patterns that keep coming back, and optional low-space and
   big-Trash notifications.
 - English and Spanish, light and dark mode, open at login.
@@ -132,6 +132,14 @@ be measured with your administrator password (read-only).
 
 <img src="screenshots/explore-en-dark.png" alt="Explore a folder" width="720">
 
+### What each thing is
+
+Rest the pointer on a file, a folder or a cleanup group and a card appears right below it, with no
+click: Apple Intelligence tells you what it is, whether it comes back by itself and how risky it is
+to delete. It's prepared on your Mac and selects nothing for you. You can turn it off in *Settings*.
+
+<img src="screenshots/card-en-dark.png" alt="Card of an installer, explained by Apple Intelligence" width="300">
+
 ### Deeper look at a folder
 
 What kinds of files fill it, big files not opened in over a year, and exact duplicates compared
@@ -170,6 +178,7 @@ back every few weeks, and an export to CSV.
 
 | Mac | Chip | macOS | Status |
 |---|---|---|---|
+| Mac Studio (2023) · `Mac14,13` | M2 Max | 27.2 | ✅ Tested |
 | MacBook Air 15" (M4, 2025) · `Mac16,13` | M4 | 26.6 | ✅ Tested |
 | Other Apple Silicon Macs (M1–M5) | — | 13 or later | ⚠️ Untested |
 | Intel Macs | — | 13 or later | ⚠️ Untested (the app runs on Intel too) |
@@ -227,6 +236,10 @@ measured on your Mac. It connects to the internet only for this:
 - **Checking this repository for a new version** (when the app opens and every 15 minutes) and,
   when there is one, downloading it from this repository's release. It sends nothing about you or
   your Mac. You can turn it off in *Settings → Updates*.
+- **Reading the list of withdrawn versions** (`blocked-versions.json` in this repository) when the
+  app, its panel or its window opens, even with update checks off (from version 0.3.0). If your version has a
+  serious bug and was withdrawn, Microspace stops scanning and removing and only offers the update. It sends nothing about
+  you or your Mac.
 - **Error reports, only if you agree** (from version 0.2.0). Microspace asks once, after its
   first scan; off by default, and you can change it anytime with **Send error reports** in
   *Settings* or at the bottom of the panel.
@@ -256,7 +269,7 @@ depend on the error reports switch: it's sent only when you press **Send**. If y
 public report, **Open on GitHub** fills in a new
 [issue](https://github.com/NightSpec/microspace-app/issues) for you.
 
-**Apple Intelligence** runs on your Mac, only when you ask. It gets names, kinds, sizes, dates,
+**Apple Intelligence** runs on your Mac, when you rest the pointer on something or ask. It gets names, kinds, sizes, dates,
 the folder each thing came from (written with `~`) and your own habits counted on this Mac, never
 file contents. Answers are kept only on this Mac.
 

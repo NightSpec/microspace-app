@@ -67,8 +67,8 @@ Microspace analiza al abrirse. No se borra nada hasta que confirmes una lista.
   más de un año y duplicados exactos.
 - **La Papelera de todos tus discos**: de dónde viene cada cosa, recupérala o borra solo lo que
   elijas.
-- **Apple Intelligence en tu Mac** (macOS 26): «¿Qué es?» para cualquier carpeta, un resumen de
-  una carpeta y una revisión de la Papelera. Solo en el propio Mac.
+- **Apple Intelligence en tu Mac** (macOS 26): deja el ratón sobre cualquier archivo o carpeta y te
+  dice qué es; además, un resumen de una carpeta y una revisión de la Papelera. Solo en el propio Mac.
 - **Historial** de lo que has liberado, lo que vuelve a llenarse una y otra vez y avisos opcionales
   de poco espacio y de Papelera grande.
 - Español e inglés, modo claro y oscuro, abrir al iniciar sesión.
@@ -136,6 +136,14 @@ administrador (solo lectura).
 
 <img src="screenshots/explore-es-dark.png" alt="Explorar una carpeta" width="720">
 
+### Qué es cada cosa
+
+Deja el ratón sobre un archivo, una carpeta o un grupo de limpieza y sale una ficha justo debajo,
+sin pulsar nada: Apple Intelligence te dice qué es, si se vuelve a crear solo y qué riesgo tiene
+borrarlo. Se prepara en tu Mac y no marca nada por ti. Puedes desactivarla en *Ajustes*.
+
+<img src="screenshots/card-es-dark.png" alt="Ficha de un instalador, explicado por Apple Intelligence" width="300">
+
 ### Análisis a fondo de una carpeta
 
 Qué tipos de archivo la llenan, archivos grandes que no abres desde hace más de un año y
@@ -174,6 +182,7 @@ lo que vuelve cada pocas semanas y una exportación a CSV.
 
 | Mac | Chip | macOS | Estado |
 |---|---|---|---|
+| Mac Studio (2023) · `Mac14,13` | M2 Max | 27.2 | ✅ Probado |
 | MacBook Air 15" (M4, 2025) · `Mac16,13` | M4 | 26.6 | ✅ Probado |
 | Otros Mac con Apple Silicon (M1–M5) | — | 13 o posterior | ⚠️ Sin probar |
 | Mac con Intel | — | 13 o posterior | ⚠️ Sin probar (la app también funciona en Intel) |
@@ -231,6 +240,10 @@ mide en tu Mac. Solo se conecta a internet para esto:
 - **Comprobar en este repositorio si hay una versión nueva** (al abrir la app y cada 15 minutos) y,
   si la hay, descargarla de la versión publicada aquí. No envía nada sobre ti ni sobre tu Mac.
   Puedes desactivarlo en *Ajustes → Actualizaciones*.
+- **Leer la lista de versiones retiradas** (`blocked-versions.json` en este repositorio) al abrir
+  la app, su panel o su ventana, aunque desactives la búsqueda de actualizaciones (desde la versión 0.3.0). Si tu
+  versión tiene un fallo grave y se ha retirado, Microspace deja de analizar y borrar y solo ofrece actualizar. No
+  envía nada sobre ti ni sobre tu Mac.
 - **Informes de errores, solo si aceptas** (desde la versión 0.2.0). Microspace pregunta una vez,
   después de su primer análisis; están desactivados por defecto y puedes cambiarlo cuando quieras
   con **Enviar informes de errores** en *Ajustes* o abajo del panel.
@@ -261,7 +274,7 @@ activados los informes de errores: solo se envía cuando pulsas **Enviar**. Si p
 público, **Abrir en GitHub** te deja rellenada una nueva
 [incidencia](https://github.com/NightSpec/microspace-app/issues).
 
-**Apple Intelligence** funciona en tu Mac, solo cuando se lo pides. Recibe nombres, tipos,
+**Apple Intelligence** funciona en tu Mac, cuando dejas el ratón sobre algo o se lo pides. Recibe nombres, tipos,
 tamaños, fechas, la carpeta de la que vino cada cosa (escrita con `~`) y tus propios hábitos
 contados en este Mac, nunca el contenido de los archivos. Las respuestas se guardan solo en este
 Mac.
